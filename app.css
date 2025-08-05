@@ -1,0 +1,88 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    font-family: "Poppins",sans-serif;
+    font-size: 2rem;
+}
+
+.Container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 120rem;
+    height: 100vh;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.Form{
+    display: flex;
+    flex-direction: column;
+    max-width: 50rem;
+    min-width: 10rem;
+    width: 100%;
+    margin: 0 auto;
+    height: 50rem;
+    padding: 3rem;
+    background-color:rgb(237, 247, 251);
+    border-radius: 40px;
+    transition: 0.5s ease;
+}
+
+.Form:hover{
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1); 
+    transform:translateY(-5px) ;
+}
+
+.Email_input{
+    margin-bottom: 5rem;
+    max-width: 40rem;
+    padding: 1rem 1rem;
+    border-radius: 20px;   
+    border: none;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.Password_input{
+    margin-bottom: 4rem;
+    max-width: 40rem;
+    padding: 1rem 1rem;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.Email_input:focus,
+.Password_input:focus {
+  outline: none; /* removes default blue outline */
+  border: 2px solid #7fa6c1; /* your custom border */
+  background-color: #ffffff; /* optional: white bg */
+  box-shadow: 0 0 0 2px rgba(0, 119, 204, 0.2); /* subtle glow */
+}
+
+
+.btn{
+    margin-bottom: 4rem;
+    max-width: 40rem;
+    padding: 1rem 1rem;
+    border-radius: 20px;
+    border: none;
+    transition: 0.5s ease;
+}
+
+.btn:hover{
+    box-shadow:0 8px 24px rgba(0, 0, 0, 0.1) ;
+    transform:translateY(-5px) ;
+    background-color: #e0f4ff;
+    cursor: pointer;
+}
+
+
